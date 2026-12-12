@@ -1,0 +1,19 @@
+# Rahasia
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data & model (besar / sensitif)
+models/
+recordings/
+outputs/
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# macOS
+.DS_Store
