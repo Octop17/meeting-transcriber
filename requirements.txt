@@ -1,0 +1,9 @@
+# Core dependencies (macOS and Windows, CPU only).
+whisperx
+fastapi
+uvicorn
+python-dotenv
+huggingface_hub
+python-docx
+openpyxl
+pytest
