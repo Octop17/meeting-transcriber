@@ -2,7 +2,7 @@
 
 Aplikasi perekam suara + transkrip **Bahasa Indonesia** yang memisahkan teks **per pembicara**, berjalan **100% lokal** di laptop melalui browser (`http://localhost`).
 
-> Status: **tahap perencanaan & setup**. Belum ada kode aplikasi.
+> Status: **v0**. Pipeline transkripsi (bagian 1) sudah bisa dipakai lewat CLI. Diarization dan web UI belum ada.
 
 ## Fitur yang direncanakan
 
@@ -27,11 +27,12 @@ Aplikasi perekam suara + transkrip **Bahasa Indonesia** yang memisahkan teks **p
 1. [Konsep & arsitektur](docs/01-konsep-arsitektur.md): cara kerja aplikasi dan struktur folder
 2. [Token Hugging Face](docs/02-token-hugging-face.md): penjelasan untuk pemula dan cara membuatnya
 3. [Setup Mac](docs/03-setup-mac.md): install tools, virtual environment, dan unduh model
+4. [Uji transkripsi](docs/04-uji-transkripsi.md): cara menguji hasil transkripsi dan catatan hasil uji
 
 ## Mulai cepat (setelah setup selesai)
 
 ```bash
 cd ~/Documents/meeting-transcriber
 source .venv/bin/activate
-# (kode aplikasi menyusul)
+python -m app.pipeline transcribe recordings/contoh.m4a   # hasil: outputs/contoh.json
 ```
