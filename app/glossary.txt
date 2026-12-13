@@ -1,0 +1,6 @@
+# Work terms for the Whisper initial prompt and post-transcription correction.
+# One term per line. Lines that start with "#" are comments.
+SFAL
+SFBD
+POL
+POD
